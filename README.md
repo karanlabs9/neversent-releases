@@ -27,7 +27,7 @@
 
 | Release | File | Size | SHA-256 |
 | --- | --- | --- | --- |
-| **v1.0.0** (Latest) | [NeverSent-v1.0.0.apk](https://github.com/karanlabs9/neversent-releases/releases/download/v1.0.0/NeverSent-v1.0.0.apk) | **12.68 MB** | `5db0eecd003904794e731d5f53d1f375480027ead97dcbc259b6e856309ec35c` |
+| **v1.0.0** (Latest) | [NeverSent-v1.0.0.apk](https://github.com/karanlabs9/neversent-releases/releases/download/v1.0.0/NeverSent-v1.0.0.apk) | **12.68 MB** | `d42789a9b67d1cc38d2530f46261805bcf31ac6d61e0d9127f9c5e0a873c4f7a` |
 
 > Browse all versions on the [Releases page](https://github.com/karanlabs9/neversent-releases/releases).
 
